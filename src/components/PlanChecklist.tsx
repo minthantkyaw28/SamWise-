@@ -117,4 +117,3 @@ const styles = StyleSheet.create({
     textDecorationLine: 'line-through',
   },
 });
-// chore: note 2026-12-21T18:51:15
