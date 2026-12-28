@@ -7,4 +7,3 @@ module.exports = function (api) {
     plugins: ['react-native-worklets/plugin'],
   };
 };
-// chore: note 2026-12-21T21:45:09
