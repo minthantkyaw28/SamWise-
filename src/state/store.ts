@@ -134,3 +134,4 @@ export const useStore = create<SamwiseState>((set) => ({
 
 /** Non-React access for the orchestrator. */
 export const store = useStore;
+// chore: note 2026-12-29T17:08:27
